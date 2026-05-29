@@ -432,7 +432,7 @@ else if (isset($_GET['status'])) {
             btn.addEventListener('click', function() {
                 const token = this.dataset.token;
                 const link = `${window.location.origin}/magang1/user.php?token=${token}`;
-                const qrUrl = `https://chart.googleapis.com/chart?cht=qr&chs=200x200&chl=${encodeURIComponent(link)}`;
+                const qrUrl = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${encodeURIComponent(link)}`;
 
                 document.getElementById('qrImage').src = qrUrl;
                 document.getElementById('qrLinkText').textContent = link;
